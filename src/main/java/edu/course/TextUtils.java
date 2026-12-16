@@ -5,3 +5,4 @@ public class TextUtils {
         return new StringBuilder(s).reverse().toString().toUpperCase();
     }
 }
+// змінено
